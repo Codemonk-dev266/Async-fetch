@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h2 id="container" class="container">Product Gallery</h2>
+
+    <div id="loading">Loading...</div>
+
+    <div class="hidden" id="error">Something went wrong</div>
+
+    <span id="Btn">
+      <button id="showBtn">Show by price</button>
+      <select name="" id="categorySelect">
+        <option value="all">All Category</option>
+        <option value="men's clothing">Men's Clothing</option>
+        <option value="women's clothing">Women's clothing</option>
+        <option value="jewelery">Jewelry</option>
+        <option value="electronics">Electronics</option>
+      </select>
+      <button id="reset">Reset</button>
+    </span>
+
+    <div id="productList"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

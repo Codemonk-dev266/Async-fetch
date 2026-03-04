@@ -1,0 +1,104 @@
+body {
+  background-color: azure;
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+#showBtn {
+  width: 120px;
+  border-radius: 7px;
+}
+
+#reset {
+  width: 120px;
+  border-radius: 7px;
+  
+}
+
+#Btn {
+  display: flex;
+  flex-direction: row;
+  margin: 10px;
+  gap: 80px;
+}
+
+#categorySelect {
+  width: 120px;
+  color: brown;
+  border-radius: 7px;
+}
+
+#productList {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-radius: 15px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 350px;
+  width: 300px;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 15px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+  padding: 10px 20px;
+  background-color: blanchedalmond;
+  text-align: center;
+  margin: 10px;
+}
+
+.cardDetail {
+  line-height: normal;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.card img {
+  height: 170px;
+  width: 140px;
+  object-fit: contain;
+}
+
+.card img:hover {
+  transform: scale(1);
+}
+
+.hidden {
+  display: none;
+}
+
+.container {
+  justify-content: center;
+  text-align: center;
+  font-size: 60px;
+  align-items: center;
+  border: 15px;
+}
+
+.card h4 {
+  justify-content: center;
+  text-align: center;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+#loading {
+  text-align: center;
+  color: green;
+  size: 18px;
+  transform: scale(1.2% 2s);
+}
